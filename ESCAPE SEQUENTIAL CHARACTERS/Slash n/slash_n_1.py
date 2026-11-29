@@ -1,0 +1,1 @@
+print("Name: Amol\nAge: 25\nCourse: Python")
